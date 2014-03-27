@@ -22,50 +22,49 @@ Pull SDL2
 * hg clone https://hg.libsdl.org/SDL_ttf
 
 Building SDL
-Open MSVC2012 IDE
-Select File|Open Project C:\Projects\SDL\VisualC\SDL_VS2012EE.sln
-Select Release|Win32 Configuration. 
-Hit F7 or Build|Build Solution
-Select File|Open Project C:\Projects\SDL_image\VisualC\SDL_image_VS2012.sln
-Select Release|Win32 Configuration. 
-Hit F7 or Build|Build Solution
-Select File|Open Project C:\Projects\SDL_mixer\VisualC\SDL_mixer_VS2012.sln
-Select Release|Win32 Configuration. 
-Hit F7 or Build|Build Solution
-Select File|Open Project C:\Projects\SDL_ttf\VisualC\SDL_ttf_VS2012.sln
-Select Release|Win32 Configuration. 
-Hit F7 or Build|Build Solution
+* Open MSVC2012 IDE
+* Select File|Open Project C:\Projects\SDL\VisualC\SDL_VS2012EE.sln
+* Select Release|Win32 Configuration. 
+* Hit F7 or Build|Build Solution
+* Select File|Open Project C:\Projects\SDL_image\VisualC\SDL_image_VS2012.sln
+* Select Release|Win32 Configuration. 
+* Hit F7 or Build|Build Solution
+* Select File|Open Project C:\Projects\SDL_mixer\VisualC\SDL_mixer_VS2012.sln
+* Select Release|Win32 Configuration. 
+* Hit F7 or Build|Build Solution
+* Select File|Open Project C:\Projects\SDL_ttf\VisualC\SDL_ttf_VS2012.sln
+* Select Release|Win32 Configuration. 
+* Hit F7 or Build|Build Solution
 
 Download zlib. http://zlib.net/zlib-1.2.8.tar.gz
-Extract into c:\projects
-rename from 'zlib-1.2.8' to 'zlib'
+* Extract into c:\projects
+* rename from 'zlib-1.2.8' to 'zlib'
 
 Download Bzip2. http://www.bzip.org/1.0.6/bzip2-1.0.6.tar.gz
-Extract into c:\projects
-(no rename)
+* Extract into c:\projects
+* (no rename)
 
 Download glew. http://sourceforge.net/projects/glew/files/glew/1.9.0/glew-1.9.0-win32.zip/download
-Extract into c:\projects
+* Extract into c:\projects
 
 Download gtk windows binaries. http://win32builder.gnome.org/gtk+-bundle_3.6.4-20130921_win32.zip
-Extract into c:\projects
+* Extract into c:\projects
 
 Download boost. http://sourceforge.net/projects/boost/files/boost/1.54.0/boost_1_54_0.zip/download
 Extract that into c:\projects and rename the directory to just 'boost'
-Building boost.
-from command prompt
-"%VS110COMNTOOLS%vsvars32.bat"
-set ZLIB_SOURCE="c:\projects\zlib"
-set BZIP2_SOURCE="C:\Projects\bzip2-1.0.6"
-b2 toolset=msvc variant=debug link=static threading=multi architecture=x86 --without-mpi --stagedir=stage32-debug-static stage
-(then wait and wait and wait)
+* Building boost from command prompt
+* "%VS110COMNTOOLS%vsvars32.bat"
+* set ZLIB_SOURCE="c:\projects\zlib"
+* set BZIP2_SOURCE="C:\Projects\bzip2-1.0.6"
+* b2 toolset=msvc variant=debug link=static threading=multi architecture=x86 --without-mpi --stagedir=stage32-debug-static stage
+* (then wait and wait and wait)
 
 Download Box2D 2.2.1: https://code.google.com/p/box2d/downloads/detail?name=Box2D_v2.2.1.zip&can=2&q=
-Extract into c:\projects
+* Extract into c:\projects
 Build Box2D
-From MSVC, File|Open Project C:\Projects\Box2D_v2.2.1\Build\vs2010\Box2D.sln
-Select Release|Win32 for the build configuration
-Hit F7 or Build|Build Solution
+* From MSVC, File|Open Project C:\Projects\Box2D_v2.2.1\Build\vs2010\Box2D.sln
+* Select Release|Win32 for the build configuration
+* Hit F7 or Build|Build Solution
 
 If you want libvpx support (default in the build file) you need to build libvpx
 * cd /d c:\projects
@@ -75,9 +74,9 @@ Then follow the follwing instructions for building http://www.webmproject.org/co
 Alternatively you can change the project pre-processor options to remove USE_LIBVPX
 
 Download lua. http://www.lua.org/ftp/lua-5.2.2.tar.gz
-Extract into c:\projects
-rename the 'lua-5.2.2' folder to 'lua'
+* Extract into c:\projects
+* rename the 'lua-5.2.2' folder to 'lua'
 
 Finally load the the anura project into the MSVC IDE: File|Open Project C:\Projects\anura\vs2012\anura\anura.sln
-Select Release|Win32 for the build configuration
-Hit F7 or Build|Build Solution
+* Select Release|Win32 for the build configuration
+* Hit F7 or Build|Build Solution
