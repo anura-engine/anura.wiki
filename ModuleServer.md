@@ -16,7 +16,11 @@ You can use the arguments --server and --port to configure the server that these
 
 ### Auto-update a module
 
-If you have a module on the client you can use the parameter --auto-update-module=XXX to have the module automatically check for updates whenever Anura is started with that module. XXX is the timeout, given in milliseconds. Note that you can put this parameter in the module's module.cfg or in master-config.cfg to ensure users always stay up to date. This will cause a (usually very small) delay at startup that reports status on the console but doesn't have any GUI.
+If you have a module on the client you can use the parameter --auto-update-modul to have the module automatically check for updates whenever Anura is started with that module. Note that you can put this parameter in the module's module.cfg or in master-config.cfg to ensure users always stay up to date. This will cause a (usually very small) delay at startup that reports status on the console but doesn't have any GUI.
+
+You can use the --auto-update-timeout setting to set the timeout for updates in milliseconds. Note that this will result in a timeout occurring if there is any pause of this duration while trying to update the module.
+
+If it takes 3 seconds or more to update a module, a window will appear on the user's screen with a progress bar showing them how long it is taking to update.
 
 ### Updating Anura binaries from the module server
 
@@ -27,6 +31,8 @@ You can make Anura update its own binaries using the module server.
 - In anura_image make a module.cfg file which contains the id of the module and a version number. e.g. `{ id: "anura-windows", version: [0,1] }`
 - Upload a new version of the anura binaries to the server using this command: `anura --utility=publish_module --path-override /path/to/anura_image --increment-version anura-windows`
 - Clients can use the command line parameters `--auto-update-anura=anura-windows` to automatically download new versions of binaries from the server.
+
+Updating Anura will occur concurrently to updating the module. It will also share the --auto-update-timeout setting.
 
 ### Run the server
 
