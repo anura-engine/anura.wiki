@@ -56,6 +56,7 @@ Extract that into c:\projects and rename the directory to just 'boost'
 * "%VS110COMNTOOLS%vsvars32.bat"
 * set ZLIB_SOURCE="c:\projects\zlib"
 * set BZIP2_SOURCE="C:\Projects\bzip2-1.0.6"
+* bootstrap
 * b2 toolset=msvc variant=debug link=static threading=multi architecture=x86 --without-mpi --stagedir=stage32-debug-static stage
 * (then wait and wait and wait)
 
