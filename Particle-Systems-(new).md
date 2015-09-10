@@ -421,3 +421,8 @@ This affector modifies the position of emitted objects so that they follow the g
 | Attribute | Optional | Type   | Description |
 | --------- | -------- | ------ | ----------- |
 | path      | required | list of points | The points are interpreted as a spline, the particle position is set by moving them along the path in a time varying manner. |
+
+
+
+
+Note also:  the program http://www.fxpression.com/ "Particle Universe" is able to edit particle systems in this format.
