@@ -2,4 +2,4 @@
 
 The documentation for Anura can be found in the [Frogatto & Friends Wiki](https://github.com/frogatto/frogatto/wiki). Further documentation can also be found on [frogatto.com](https://frogatto.com).
 
-### [How to Download Anura](Prebuilt-Binaries)
+### [Where to Download Anura](Prebuilt-Binaries)
