@@ -4,7 +4,7 @@ The status of our automated build system (aka our "BuildBot") status can be foun
 
 ###Builds:
 * **Windows Trunk build (unstable):**
-  * (32-bits) https://www.dropbox.com/s/rehfxnzqlq82w8z/anura-latest-Win32.7z?dl=0
+  * (32-bits) https://www.dropbox.com/s/rehfxnzqlq82w8z/anura-latest-Win32.7z?dl=0 -- this is the recommended Windows build to get for most development work.
   * (64-bits) https://www.dropbox.com/s/1wdve0tysnhdzby/anura-latest-x64.7z?dl=0
 * **Windows Master build (stable)**: https://www.dropbox.com/s/y3ii7hhyhzg4hxh/anura-latest-win.7z?dl=0
 * **Linux**: http://www.theargentlark.com/anura/  (You can also build from source using our makefile).
