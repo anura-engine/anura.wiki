@@ -1,4 +1,4 @@
-We have a build script that automatically produces a runnable exe of the engine every time someone commits a change.  If you have a copy of the Anura repository, you should be able to run the game by unzipping this in the `anura` folder (and naturally updating the git repo as well, to receive any new data files the change may depend on).
+We have a build script that automatically produces a runnable exe of the engine every time someone commits a change.  If you have a copy of the `trunk` branch of the Anura repository, you should be able to run the game by unzipping this in the `anura` folder (and naturally updating the git repo as well, to receive any new data files the change may depend on).
 
 The status of our automated build system (aka our "BuildBot") status can be found here:  http://theargentlark.com:8010/waterfall
 
