@@ -61,8 +61,7 @@ We might create a smoother blur by storing the position of an object between fra
 	),
 	
 	set(_previous_pos, [mid_x, mid_y]),
-        ]
-        "
+	]"
     },
 
 
