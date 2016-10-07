@@ -19,19 +19,19 @@ Note that something distinctive about Anura's use of enums is you don't have to 
     MoveType: "enum {walk, run, jump}",
     GroundMoveType: "enum {walk, run}",
 
-Note that in this case, GroundMoveType is convertible to MoveType, but MoveType is not convertible to GroundMoveType (because it might be a jump).
+Note that in this case, `GroundMoveType` is convertible to `MoveType`, but `MoveType` is not convertible to `GroundMoveType` (because it might be a jump).
 
 ##Details
 
-The 'enum' type is a separate, distinct type. An enum is not directly convertible from or to any other type. An enum type is created using the syntax,
+The `enum` type is a separate, distinct type. An enum is not directly convertible from or to any other type. An enum type is created using the syntax,
 
     enum {A, B, C, ...}
 
 Where A, B, C are identifiers that meet the standard requirements for identifiers.
 
-Note that the 'enum' keyword is also used in an expression to create an enum value.
+Note that the `enum` keyword is also used in an expression to create an enum value.
 
-   enum A
+   `enum A`
 
 Note that there is protection for mis-typing an enum. For instance,
 
@@ -39,4 +39,4 @@ Note that there is protection for mis-typing an enum. For instance,
         move_type = enum jmp
     "
 
-This would trigger a strict-mode error since we are comparing an expression of type enum{walk,run,jump} to an expression of type enum{jmp} and completely disjoint enums are considered incompatible with each other.
+This would trigger a strict-mode error since we are comparing an expression of type `enum{walk,run,jump}` to an expression of type `enum{jmp}` and completely disjoint enums are considered incompatible with each other.
