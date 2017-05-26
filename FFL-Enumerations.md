@@ -1,4 +1,4 @@
-##Quickstart
+## Quickstart
 
 Let's suppose you are implementing a function which enables an object to move to a location, but you want to pass a field indicating the method the object uses to move, out of several possibilities: walking, running, or jumping. This is a perfect use case for using an enumeration, or enum.
 
@@ -21,7 +21,7 @@ Note that something distinctive about Anura's use of enums is you don't have to 
 
 Note that in this case, `GroundMoveType` is convertible to `MoveType`, but `MoveType` is not convertible to `GroundMoveType` (because it might be a jump).
 
-##Details
+## Details
 
 The `enum` type is a separate, distinct type. An enum is not directly convertible from or to any other type. An enum type is created using the syntax,
 
