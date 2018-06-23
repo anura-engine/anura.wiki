@@ -119,4 +119,4 @@
   *  wave(int) -> int : a wave with a period of 1000 and height of 1000
   * weighted_graph(directed_graph, weight_expression) -> a weighted directed graph
   *  write_document(string filename, doc) : writes 'doc' to the given filename
-  * zip(list1, list2, expr=null) -> list
+  * zip(list1, list2, expr=a+b) -> list
