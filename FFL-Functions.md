@@ -40,9 +40,9 @@
   * directed_graph(list_of_vertexes, adjacent_expression) -> a directed graph
   *  dump(msg[, expr]) : evaluates and returns expr. Will print 'msg' to stderr if it's printable, or execute it if it's an executable command.
   * edit_and_continue(expr, filename)
-  *  eval(str, [arg]) : evaluate the given string as FFL
+  *  eval(str, [arg]) : returns the result of evaluating the given string as an FFL expression, or null if error parsing formula
   * eval_lua(str)
-  *  eval_no_recover(str, [arg]) : evaluate the given string as FFL
+  *  eval_no_recover(str, [arg]) : returns the result of evaluating the given string as an FFL expression
   *  eval_with_timeout(int time_ms, expr) : evals expr, but with a timeout of time_ms. This will not pre-emptively time out, but while expr is evaluating, has_timed_out() will start evaluating to true if the timeout has elapsed.
   *  exp(x) : Calculate the exponential function of x, whatever that means.
   * file_backed_map(string filename, function generate_new, map initial_values)
