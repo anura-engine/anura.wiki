@@ -3,7 +3,7 @@ Anura Windows Build Instructions
 
 Assumes the following are installed 
  * git  (I like to use Git Extensions https://code.google.com/p/gitextensions/)
- * mercurial (http://tortoisehg.bitbucket.org/)
+ * mercurial (https://tortoisehg.bitbucket.io/)
  * MSVC2012 (normal or EE) + service packs http://www.microsoft.com/en-us/download/details.aspx?id=34673 
  * 7-zip http://sourceforge.net/p/sevenzip/discussion/45797/thread/49e6a4d4/
 
