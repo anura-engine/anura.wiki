@@ -37,10 +37,16 @@ Building SDL
 * Select File|Open Project C:\Projects\SDL_mixer\VisualC\SDL_mixer.sln
 * Re-target SDK and Toolset if prompted to do so
 * Select Release|Win32 Configuration. 
+* Select all the projects within the solution by holding down Ctrl while clicking them, then right-click and choose Properties
+* Add the following to VC++ Directories|Include Directories: `..\..\SDL\include;..\..\..\SDL\include;`
+* Add the following to VC++ Directories|Include Libraries: `..\..\SDL\VisualC\Win32\Release;`
 * Hit F7 or Build|Build Solution
 * Select File|Open Project C:\Projects\SDL_ttf\VisualC\SDL_ttf.sln
 * Re-target SDK and Toolset if prompted to do so
 * Select Release|Win32 Configuration. 
+* Select all the projects within the solution by holding down Ctrl while clicking them, then right-click and choose Properties
+* Add the following to VC++ Directories|Include Directories: `..\..\SDL\include;..\..\..\SDL\include;`
+* Add the following to VC++ Directories|Include Libraries: `..\..\SDL\VisualC\Win32\Release;`
 * Hit F7 or Build|Build Solution
 
 Download zlib. http://zlib.net/zlib-1.2.8.tar.gz
