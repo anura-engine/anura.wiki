@@ -4,7 +4,7 @@ Anura Windows Build Instructions
 Assumes the following are installed 
  * git  (I like to use Git Extensions https://code.google.com/p/gitextensions/)
  * mercurial (https://tortoisehg.bitbucket.io/)
- * MSVC2012 (normal or EE) + service packs http://www.microsoft.com/en-us/download/details.aspx?id=34673 
+ * Microsoft Visual Studio 2017 (Community edition is sufficient) https://visualstudio.microsoft.com/vs/features/cplusplus/ (choose the installation options for Visual C++ and for building Windows Desktop Applications)
  * 7-zip http://sourceforge.net/p/sevenzip/discussion/45797/thread/49e6a4d4/
 
 Decide on a directory to put the anura project and dependencies. I like to use c:\projects
@@ -14,7 +14,7 @@ Open a command prompt, change directory to your projects directory
 * git clone https://github.com/anura-engine/anura.git   
 (If you have write access to the project use this link git@github.com:anura-engine/anura.git)
 
-Pull SDL2
+Pull these SDL2 projects to the same "projects" directory as well
 
 * hg clone https://hg.libsdl.org/SDL
 * hg clone https://hg.libsdl.org/SDL_image
@@ -22,17 +22,21 @@ Pull SDL2
 * hg clone https://hg.libsdl.org/SDL_ttf
 
 Building SDL
-* Open MSVC2012 IDE
-* Select File|Open Project C:\Projects\SDL\VisualC\SDL_VS2012EE.sln
+* Open MSVC2017 IDE
+* Select File|Open Project C:\Projects\SDL\VisualC\SDL.sln
+* Re-target SDK and Toolset if prompted to do so
 * Select Release|Win32 Configuration. 
 * Hit F7 or Build|Build Solution
-* Select File|Open Project C:\Projects\SDL_image\VisualC\SDL_image_VS2012.sln
+* Select File|Open Project C:\Projects\SDL_image\VisualC\SDL_image.sln
+* Re-target SDK and Toolset if prompted to do so
 * Select Release|Win32 Configuration. 
 * Hit F7 or Build|Build Solution
-* Select File|Open Project C:\Projects\SDL_mixer\VisualC\SDL_mixer_VS2012.sln
+* Select File|Open Project C:\Projects\SDL_mixer\VisualC\SDL_mixer.sln
+* Re-target SDK and Toolset if prompted to do so
 * Select Release|Win32 Configuration. 
 * Hit F7 or Build|Build Solution
-* Select File|Open Project C:\Projects\SDL_ttf\VisualC\SDL_ttf_VS2012.sln
+* Select File|Open Project C:\Projects\SDL_ttf\VisualC\SDL_ttf.sln
+* Re-target SDK and Toolset if prompted to do so
 * Select Release|Win32 Configuration. 
 * Hit F7 or Build|Build Solution
 
