@@ -50,7 +50,7 @@ Building SDL
 * Hit F7 or Build|Build Solution
 
 Download zlib. http://zlib.net/zlib-1.2.11.tar.gz
-* Extract into c:\projects
+* Extract into c:\projects  (obviously, the _contents_ of the tar file; you may have to extract twice)
 * rename from 'zlib-1.2.11' to 'zlib'
 
 Download Bzip2. http://www.bzip.org/1.0.6/bzip2-1.0.6.tar.gz
