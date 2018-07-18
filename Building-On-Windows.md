@@ -49,9 +49,9 @@ Building SDL
 * Add the following to VC++ Directories|Include Libraries: `..\..\SDL\VisualC\Win32\Release;`
 * Hit F7 or Build|Build Solution
 
-Download zlib. http://zlib.net/zlib-1.2.8.tar.gz
+Download zlib. http://zlib.net/zlib-1.2.11.tar.gz
 * Extract into c:\projects
-* rename from 'zlib-1.2.8' to 'zlib'
+* rename from 'zlib-1.2.11' to 'zlib'
 
 Download Bzip2. http://www.bzip.org/1.0.6/bzip2-1.0.6.tar.gz
 * Extract into c:\projects
