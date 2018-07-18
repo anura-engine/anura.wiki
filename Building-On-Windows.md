@@ -65,10 +65,10 @@ Download glew. http://sourceforge.net/projects/glew/files/glew/1.9.0/glew-1.9.0-
 Download gtk windows binaries. http://win32builder.gnome.org/gtk+-bundle_3.6.4-20130921_win32.zip
 * Extract into c:\projects
 
-Download boost. http://sourceforge.net/projects/boost/files/boost/1.54.0/boost_1_54_0.zip/download
+Download boost. https://www.boost.org/users/history/version_1_67_0.html
 Extract that into c:\projects and rename the directory to just 'boost'
-* Building boost from command prompt
-* "%VS110COMNTOOLS%vsvars32.bat"
+* From Windows Start Menu, find and run "Developer Command Prompt for VS 2017"
+* cd C:\Projects\boost\boost_1_67_0
 * set ZLIB_SOURCE="c:\projects\zlib"
 * set BZIP2_SOURCE="C:\Projects\bzip2-1.0.6"
 * bootstrap
