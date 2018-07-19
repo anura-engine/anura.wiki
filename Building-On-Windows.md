@@ -93,6 +93,9 @@ Download lua. http://www.lua.org/ftp/lua-5.2.2.tar.gz
 * Extract into c:\projects
 * rename the 'lua-5.2.2' folder to 'lua'
 
+Update the contents of Projects\anura\external
+* Replace the existing library, header, and dll files with the new versions acquired above
+
 Finally load the the anura project into the MSVC IDE: File|Open Project C:\Projects\anura\vs2012\anura\anura.sln
 * Select Release|Win32 for the build configuration
 * Hit F7 or Build|Build Solution
