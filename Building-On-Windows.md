@@ -95,6 +95,30 @@ Download lua. http://www.lua.org/ftp/lua-5.2.2.tar.gz
 
 Update the contents of Projects\anura\external
 * Replace the existing library, header, and dll files with the new versions acquired above
+```
+cd C:\Projects\
+erase anura\external\lib\Win32\libboost*
+copy boost\boost_1_67_0\stage32-debug-static\lib\*-x32-*.lib anura\external\lib\Win32
+erase anura\external\include\boost
+copy  boost\boost_1_67_0\boost anura\external\include\
+copy /Y SDL\VisualC\Win32\Release\*.lib anura\external\lib\Win32
+copy /Y SDL\VisualC\Win32\Release\*.exp anura\external\lib\Win32
+copy /Y SDL\VisualC\Win32\Release\*.dll anura\external\bin\Win32
+copy /Y SDL_ttf\VisualC\Win32\Release\*.lib anura\external\lib\Win32
+copy /Y SDL_ttf\VisualC\Win32\Release\*.exp anura\external\lib\Win32
+copy /Y SDL_ttf\VisualC\Win32\Release\*.dll anura\external\bin\Win32
+copy /Y SDL_image\VisualC\Win32\Release\*.lib anura\external\lib\Win32
+copy /Y SDL_image\VisualC\Win32\Release\*.exp anura\external\lib\Win32
+copy /Y SDL_image\VisualC\Win32\Release\*.dll anura\external\bin\Win32
+copy /Y SDL_mixer\VisualC\Win32\Release\*.lib anura\external\lib\Win32
+copy /Y SDL_mixer\VisualC\Win32\Release\*.exp anura\external\lib\Win32
+copy /Y SDL_mixer\VisualC\Win32\Release\*.dll anura\external\bin\Win32
+erase anura\external\include\SDL\*
+copy  SDL\include\* anura\external\include\SDL\
+copy  SDL_ttf\*.h anura\external\include\SDL\
+copy  SDL_image\*.h anura\external\include\SDL\
+copy  SDL_mixer\*.h anura\external\include\SDL\
+```
 
 Finally load the the anura project into the MSVC IDE: File|Open Project C:\Projects\anura\vs2012\anura\anura.sln
 * Select Release|Win32 for the build configuration
