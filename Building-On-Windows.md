@@ -99,8 +99,12 @@ Update the contents of Projects\anura\external
 cd C:\Projects\
 erase anura\external\lib\Win32\libboost*
 copy boost\boost_1_67_0\stage32-debug-static\lib\*-x32-*.lib anura\external\lib\Win32
+
+REM *** This part you may want to do by hand with file explorer, because it is a ton of files 
+REM *** and the command written here seems not to work... FIXME
 erase anura\external\include\boost
 copy  boost\boost_1_67_0\boost anura\external\include\
+
 copy /Y SDL\VisualC\Win32\Release\*.lib anura\external\lib\Win32
 copy /Y SDL\VisualC\Win32\Release\*.exp anura\external\lib\Win32
 copy /Y SDL\VisualC\Win32\Release\*.dll anura\external\bin\Win32
