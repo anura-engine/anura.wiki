@@ -10,6 +10,8 @@ Assumes the following are installed
 Decide on a directory to put the anura project and dependencies. I like to use c:\projects
 Open a command prompt, change directory to your projects directory
 
+_Note: box2d, lua, libvpx are optional, and not built by default._
+
 * cd /d c:\projects
 * git clone https://github.com/anura-engine/anura.git   
 (If you have write access to the project use this link git@github.com:anura-engine/anura.git)
@@ -65,15 +67,15 @@ Download glew. http://sourceforge.net/projects/glew/files/glew/1.9.0/glew-1.9.0-
 Download gtk windows binaries. http://win32builder.gnome.org/gtk+-bundle_3.6.4-20130921_win32.zip
 * Extract into c:\projects
 
-Download boost. https://www.boost.org/users/history/version_1_67_0.html
+Download boost. https://www.boost.org/users/history/version_1_71_0.html
 Extract that into c:\projects and rename the directory to just 'boost'
 * From Windows Start Menu, find and run "Developer Command Prompt for VS 2017"
-* cd C:\Projects\boost\boost_1_67_0
+* cd C:\Projects\boost\boost_1_71_0
 * set ZLIB_SOURCE="c:\projects\zlib"
 * set BZIP2_SOURCE="C:\Projects\bzip2-1.0.6"
 * bootstrap
 * b2 toolset=msvc variant=debug link=static threading=multi architecture=x86 --without-mpi --stagedir=stage32-debug-static stage
-* (then wait and wait and wait)
+* (then wait)
 
 Download Box2D 2.2.1: https://code.google.com/p/box2d/downloads/detail?name=Box2D_v2.2.1.zip&can=2&q=
 * Extract into c:\projects
@@ -123,7 +125,45 @@ copy  SDL_ttf\*.h anura\external\include\SDL\
 copy  SDL_image\*.h anura\external\include\SDL\
 copy  SDL_mixer\*.h anura\external\include\SDL\
 ```
+**OR** in WSL
+```bash
+export ANURA_DIR=Anura
+export BOOST_DIR=boost_1_71_0
+rm -r $ANURA_DIR/external/lib/Win32/libboost* || true
+cp $BOOST_DIR/stage32-release-static/lib/*-x32-*.lib Anura/external/lib/Win32/
+
+rm $ANURA_DIR/external/include/boost -r
+cp -r $BOOST_DIR/boost anura/external/include/
+
+cp SDL/VisualC/Win32/Release/*.lib $ANURA_DIR/external/lib/Win32
+cp SDL/VisualC/Win32/Release/*.exp $ANURA_DIR/external/lib/Win32
+cp SDL/VisualC/Win32/Release/*.dll $ANURA_DIR/external/bin/Win32
+cp SDL_ttf/VisualC/Win32/Release/*.lib $ANURA_DIR/external/lib/Win32
+cp SDL_ttf/VisualC/Win32/Release/*.exp $ANURA_DIR/external/lib/Win32
+cp SDL_ttf/VisualC/Win32/Release/*.dll $ANURA_DIR/external/bin/Win32
+cp SDL_image/VisualC/Win32/Release/*.lib $ANURA_DIR/external/lib/Win32
+cp SDL_image/VisualC/Win32/Release/*.exp $ANURA_DIR/external/lib/Win32
+cp SDL_image/VisualC/Win32/Release/*.dll $ANURA_DIR/external/bin/Win32
+cp SDL_mixer/VisualC/Win32/Release/*.lib $ANURA_DIR/external/lib/Win32
+cp SDL_mixer/VisualC/Win32/Release/*.exp $ANURA_DIR/external/lib/Win32
+cp SDL_mixer/VisualC/Win32/Release/*.dll $ANURA_DIR/external/bin/Win32
+rm -r $ANURA_DIR/external/include/SDL/*
+cp -r  SDL/include/* $ANURA_DIR/external/include/SDL/
+cp -r  SDL_ttf/*.h $ANURA_DIR/external/include/SDL/
+cp -r  SDL_image/*.h $ANURA_DIR/external/include/SDL/
+cp -r  SDL_mixer/include/*.h $ANURA_DIR/external/include/SDL/
+```
 
 Finally load the the anura project into the MSVC IDE: File|Open Project C:\Projects\anura\vs2012\anura\anura.sln
 * Select Release|Win32 for the build configuration
 * Hit F7 or Build|Build Solution
+
+You can clean the solution with the following script. (Run it in your build root, in my case, ~Anura/build-Win32, in WSL.)
+```bash
+rm -r modules/Cube_Trains
+rm -r modules/elisa
+rm -r modules/lib_dialog
+rm -r modules/tbs
+rm -r modules/frogatto/\.git
+rm -r modules/citadel
+```
