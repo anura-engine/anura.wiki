@@ -15,6 +15,9 @@ _Note: box2d, lua, libvpx are optional, and not built by default._
 * cd /d c:\projects
 * git clone https://github.com/anura-engine/anura.git   
 (If you have write access to the project use this link git@github.com:anura-engine/anura.git)
+* cd anura
+* git submodule init
+* git submodule update
 
 Pull these SDL2 projects to the same "projects" directory as well
 
